@@ -1,0 +1,64 @@
+ID,Data,Produto,Categoria,Quantidade,Preco
+1,2023-09-09,Jaqueta,Vestuário,5.0,286.09
+2,2023-01-30,Jaqueta,Vestuário,10.0,325.99
+3,2023-02-12,Jaqueta,Vestuário,7.0,314.99
+4,2023-01-16,Notebook,Eletrônicos,7.0,3837.03
+5,2023-05-09,Tênis,Vestuário,10.0,261.73
+6,2023-08-20,Smartwatch,Eletrônicos,1.0,870.21
+7,2023-06-12,Aspirador de Pó,Casa e Cozinha,,402.23
+8,2023-09-06,Panela Elétrica,Casa e Cozinha,10.0,210.24
+9,2023-09-06,Liquidificador,Casa e Cozinha,6.0,91.0
+10,2023-07-05,Panela Elétrica,Casa e Cozinha,4.0,191.93
+11,2023-06-24,Panela Elétrica,Casa e Cozinha,10.0,198.04
+12,2023-08-18,Smartwatch,Eletrônicos,2.0,735.92
+13,2023-10-31,Panela Elétrica,Casa e Cozinha,7.0,180.31
+14,2023-02-02,Cafeteira,Casa e Cozinha,3.0,142.85
+15,2023-09-07,Panela Elétrica,Casa e Cozinha,8.0,181.84
+16,2023-09-24,Smartphone,Eletrônicos,6.0,1443.26
+17,2023-03-04,Calça Jeans,Vestuário,9.0,128.0
+18,2023-10-12,Calça Jeans,Vestuário,1.0,109.4
+19,2023-01-09,Tênis,Vestuário,9.0,273.62
+20,2023-05-10,Panela Elétrica,Casa e Cozinha,4.0,197.9
+21,2023-01-20,Tênis,Vestuário,8.0,252.21
+22,2023-05-10,Calça Jeans,Vestuário,2.0,111.48
+23,2023-01-30,Liquidificador,Casa e Cozinha,8.0,91.14
+24,2023-07-20,Calça Jeans,Vestuário,6.0,117.18
+25,2023-02-11,Notebook,Eletrônicos,10.0,3472.71
+26,2023-11-29,Camiseta,Vestuário,,46.39
+27,2023-12-03,Notebook,Eletrônicos,6.0,3740.43
+28,2023-07-20,Camiseta,Vestuário,2.0,46.42
+29,2023-07-31,Tablet,Eletrônicos,6.0,1084.67
+30,2023-08-25,Tablet,Eletrônicos,4.0,1095.38
+31,2023-09-28,Smartphone,Eletrônicos,10.0,1523.62
+32,2023-01-18,Smartphone,Eletrônicos,5.0,1442.79
+33,2023-11-16,Aspirador de Pó,Casa e Cozinha,8.0,423.1
+34,2023-08-15,Notebook,Eletrônicos,9.0,3211.3
+35,2023-10-21,Panela Elétrica,Casa e Cozinha,5.0,183.59
+36,2023-05-10,Cafeteira,Casa e Cozinha,8.0,144.79
+37,2023-08-11,Liquidificador,Casa e Cozinha,6.0,98.49
+38,2023-11-23,Tablet,Eletrônicos,3.0,1256.78
+39,2023-02-24,Panela Elétrica,Casa e Cozinha,4.0,182.61
+40,2023-02-04,Cafeteira,Casa e Cozinha,2.0,145.6
+41,2023-12-25,Tablet,Eletrônicos,10.0,1123.72
+42,2023-03-24,Tablet,Eletrônicos,1.0,1083.35
+43,2023-01-21,Smartwatch,Eletrônicos,,786.3
+44,2023-03-24,Panela Elétrica,Casa e Cozinha,10.0,216.96
+45,2023-09-08,Aspirador de Pó,Casa e Cozinha,7.0,407.61
+46,2023-05-15,Liquidificador,Casa e Cozinha,9.0,91.9
+47,2023-05-25,Smartphone,Eletrônicos,8.0,1453.66
+48,2023-04-21,Jaqueta,Vestuário,,318.65
+49,2023-07-08,Aspirador de Pó,Casa e Cozinha,6.0,393.79
+50,2023-09-02,Camiseta,Vestuário,10.0,48.11
+51,2023-06-21,Tênis,Vestuário,8.0,232.3
+52,2023-12-03,Calça Jeans,Vestuário,9.0,122.67
+53,2023-12-21,Jaqueta,Vestuário,1.0,325.2
+54,2023-01-21,Camiseta,Vestuário,6.0,52.36
+55,2023-08-24,Notebook,Eletrônicos,2.0,3434.22
+56,2023-10-19,Aspirador de Pó,Casa e Cozinha,10.0,373.13
+57,2023-01-22,Aspirador de Pó,Casa e Cozinha,4.0,426.3
+58,2023-01-04,Panela Elétrica,Casa e Cozinha,7.0,192.23
+59,2023-01-01,Jaqueta,Vestuário,,291.39
+60,2023-05-26,Notebook,Eletrônicos,8.0,3341.39
+4,2023-01-16,Notebook,Eletrônicos,7.0,3837.03
+42,2023-03-24,Tablet,Eletrônicos,1.0,1083.35
+22,2023-05-10,Calça Jeans,Vestuário,2.0,111.48
